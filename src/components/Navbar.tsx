@@ -27,16 +27,23 @@ export function Navbar() {
         ${scrolled ? 'border-b border-corporate-200' : 'border-b border-transparent'}
       `}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20 lg:h-24">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between min-h-20 lg:min-h-24 py-3">
           {/* Logo */}
-          <div className="flex items-center gap-3 cursor-pointer" onClick={() => window.scrollTo(0, 0)}>
-            <img src="/logo-mark.png" alt="ReDirection Innovations Inc" className="h-11 w-auto" />
-            <div className="hidden md:block leading-tight">
-              <p className="text-xl font-bold tracking-tight font-display text-corporate-900">
+          <div
+            className="flex items-center gap-3 cursor-pointer shrink-0 py-1.5"
+            onClick={() => window.scrollTo(0, 0)}
+          >
+            <img
+              src="/logo-mark.png"
+              alt="ReDirection Innovations Inc"
+              className="h-11 w-auto flex-shrink-0"
+            />
+            <div className="hidden md:flex flex-col justify-center overflow-visible py-1">
+              <p className="text-xl font-bold tracking-tight font-display leading-snug text-corporate-900">
                 Re<span className="text-redirection-500">Direction</span>
               </p>
-              <p className="text-lg font-semibold tracking-tight font-display text-corporate-900">
+              <p className="text-lg font-semibold tracking-tight font-display leading-snug text-corporate-900">
                 Innovations Inc
               </p>
             </div>
@@ -95,26 +102,19 @@ export function Navbar() {
               className="flex items-center gap-2 px-4 py-3 text-dark-600 hover:bg-redirection-50 hover:text-redirection-600 rounded-xl transition-colors"
               onClick={() => setIsOpen(false)}
             >
-              <Lock className="w-4 h-4" />
+                            <Lock className="w-4 h-4" />
               Admin Console
             </a>
 
-
-
-
-
-
-
-
-                        <a
-                          href="https://m.me/61597344870272"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="block px-4 py-3 bg-redirection-600 text-white text-center font-medium rounded-xl hover:bg-redirection-700 transition-colors"
-                          onClick={() => setIsOpen(false)}
-                        >
-                          Umorder Ngayon
-                        </a>
+            <a
+              href="https://m.me/61597344870272"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block px-4 py-3 bg-redirection-600 text-white text-center font-medium rounded-xl hover:bg-redirection-700 transition-colors"
+              onClick={() => setIsOpen(false)}
+            >
+              Umorder Ngayon
+            </a>
           </div>
         </div>
       )}

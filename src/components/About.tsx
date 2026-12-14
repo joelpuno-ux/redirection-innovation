@@ -8,10 +8,13 @@ export function About() {
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-redirection-100 text-redirection-700 text-sm font-medium mb-6">
             <span className="w-2 h-2 rounded-full bg-redirection-600" />
             Corporate Profile
-          </span>
-          <h2 className="text-4xl md:text-5xl font-bold text-corporate-900 mb-6 tracking-tight">
+                    </span>
+          <h2 className="text-4xl md:text-5xl font-bold text-corporate-900 mb-4 tracking-tight">
             About Redirection Innovation Inc.
           </h2>
+          <p className="text-redirection-600 font-semibold italic tracking-wide mb-6">
+            Serving with Purpose, Directing Success.
+          </p>
           <p className="text-lg md:text-xl text-corporate-600 max-w-2xl mx-auto leading-relaxed">
             A homegrown Philippine technology company building digital solutions that empower
             local businesses and connect communities across Central Luzon.

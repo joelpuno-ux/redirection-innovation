@@ -9,7 +9,7 @@ export function Footer() {
       <div className="section-container pt-16 pb-8">
         <div className="grid lg:grid-cols-4 gap-12 lg:gap-16 pb-12">
           {/* Brand */}
-          <div className="lg:col-span-2">
+                    <div className="lg:col-span-2">
             <div className="mb-6 inline-block bg-white rounded-2xl p-4 shadow-lg">
               <img
                 src="/logo-full.png"
@@ -17,6 +17,9 @@ export function Footer() {
                 className="w-56 h-auto"
               />
             </div>
+            <p className="text-redirection-400 font-semibold text-sm italic mb-3">
+              Serving with Purpose, Directing Success.
+            </p>
             <p className="text-dark-300 text-sm leading-relaxed max-w-sm">
               Building technology solutions that empower local businesses and connect
               communities across the Philippines.
