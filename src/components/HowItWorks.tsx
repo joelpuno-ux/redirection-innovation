@@ -115,7 +115,12 @@ export function HowItWorks() {
                 </li>
               ))}
             </ul>
-            <a href="#contact" className="btn-primary mt-auto inline-flex items-center justify-center gap-2">
+            <a
+              href="https://m.me/61597344870272?text=Mag-aapply%20po%20ako%20bilang%20Partner%20Merchant%20sa%20BillMoCo%20Express"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary mt-auto inline-flex items-center justify-center gap-2"
+            >
               Mag-apply Bilang Merchant <ArrowRight className="w-4 h-4" />
             </a>
           </div>
@@ -139,7 +144,12 @@ export function HowItWorks() {
                 </li>
               ))}
             </ul>
-            <a href="#contact" className="btn-outline mt-auto inline-flex items-center justify-center gap-2">
+            <a
+              href="https://m.me/61597344870272?text=Mag-aapply%20po%20ako%20bilang%20Rider%20sa%20BillMoCo%20Express"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-outline mt-auto inline-flex items-center justify-center gap-2"
+            >
               <ReceiptText className="w-4 h-4" /> Mag-apply Bilang Rider
             </a>
           </div>
