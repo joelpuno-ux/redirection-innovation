@@ -41,7 +41,7 @@ export function PrivacyPolicyModal({ onClose }: PrivacyPolicyModalProps) {
         <div className="sticky top-0 z-10 bg-white/95 backdrop-blur-sm border-b border-corporate-100 px-6 sm:px-10 py-5 flex items-start justify-between gap-4">
           <div>
             <h2 id="privacy-policy-title" className="text-xl sm:text-2xl font-bold text-corporate-900 leading-tight">
-              Privacy Policy para sa Redirection Innovation at Kabyaw Eats
+              Privacy Policy para sa Redirection Innovation at BillMoCo Express
             </h2>
             <p className="text-xs text-corporate-500 mt-1">Huling binago: Nobyembre 14, 2026</p>
           </div>
@@ -61,8 +61,8 @@ export function PrivacyPolicyModal({ onClose }: PrivacyPolicyModalProps) {
           <p>
             Iginagalang at pinoprotektahan ng Redirection Innovation Inc. ("kami", "aming kumpanya")
             ang iyong privacy. Ipapaliwanag ng Privacy Policy na ito kung paano namin kinokolekta,
-            ginagamit, at pinoprotektahan ang iyong impormasyon kapag ginagamit mo ang aming website
-            (redirectioninnovation.com) at ang aming mobile application na Kabyaw Eats.
+                        ginagamit, at pinoprotektahan ang iyong impormasyon kapag ginagamit mo ang aming website
+            (redirectioninnovation.com) at ang aming serbisyo na BillMoCo Express.
           </p>
           <p>
             Sa paggamit ng aming mga serbisyo, sumasang-ayon ka sa pangongolekta at paggamit ng
@@ -94,7 +94,7 @@ export function PrivacyPolicyModal({ onClose }: PrivacyPolicyModalProps) {
             <h3 className="text-lg font-bold text-corporate-900 mb-3">2. Paano Namin Ginagamit ang Iyong Impormasyon</h3>
             <p className="mb-3">Ang mga nakolektang datos ay ginagamit para sa mga sumusunod na layunin:</p>
             <ul className="space-y-2 list-disc pl-5">
-              <li>Upang maibigay at mapanatili ang aming mga serbisyo sa Kabyaw Eats at Redirection Innovation.</li>
+              <li>Upang maibigay at mapanatili ang aming mga serbisyo sa BillMoCo Express at Redirection Innovation.</li>
               <li>Upang iproseso ang mga transaksyon, paghahatid, o komunikasyon sa pagitan ng mga merchant, rider, at mga kliyente.</li>
               <li>Upang magpadala ng mga update, abiso, o tugon sa mga katanungan sa pamamagitan ng aming suporta.</li>
             </ul>
@@ -107,7 +107,7 @@ export function PrivacyPolicyModal({ onClose }: PrivacyPolicyModalProps) {
               ibahagi ito sa mga sumusunod na sitwasyon:
             </p>
             <ul className="space-y-2 list-disc pl-5">
-              <li>Sa mga awtorisadong kasosyo sa paghahatid (mga rider) at merchant para maisagawa ang transaksyon sa Kabyaw Eats.</li>
+              <li>Sa mga awtorisadong kasosyo sa paghahatid (mga rider) at merchant para maisagawa ang transaksyon sa BillMoCo Express.</li>
               <li>Kung kinakailangan ng batas o ng mga regulasyon ng pamahalaan (tulad ng SEC o BIR sa Pilipinas).</li>
             </ul>
           </section>

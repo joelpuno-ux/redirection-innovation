@@ -5,14 +5,10 @@ import { CoreServices } from './components/CoreServices';
 import { SmartOrdering } from './components/SmartOrdering';
 import { Coverage } from './components/Coverage';
 import { HowItWorks } from './components/HowItWorks';
-import { KabyawEats } from './components/KabyawEats';
-import { GoZeb } from './components/GoZeb';
 import { About } from './components/About';
 import { Contact } from './components/Contact';
-import { MerchantsList } from './components/MerchantsList';
 import { Footer } from './components/Footer';
 import { AdminApp } from './components/admin/AdminApp';
-
 /** Hidden admin route: #/admin lang ang entry point — walang link sa public nav. */
 function useHashRoute(): string {
   const [hash, setHash] = useState(() => window.location.hash);
@@ -36,11 +32,8 @@ function App() {
       <SmartOrdering />
       <Coverage />
       <HowItWorks />
-      <KabyawEats />
-      <GoZeb />
       <About />
       <Contact />
-      <MerchantsList />
       <Footer />
     </div>
   );

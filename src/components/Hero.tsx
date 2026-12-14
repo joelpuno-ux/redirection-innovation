@@ -88,7 +88,12 @@ export function Hero() {
             </p>
 
             <div className={`flex flex-wrap items-center gap-3 pt-8 ${ease('reveal-delay-3')}`}>
-              <a href="#order" className="btn-primary flex items-center gap-2">
+                            <a
+                href="https://m.me/61597344870272"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary flex items-center gap-2"
+              >
                 Umorder Ngayon <ArrowRight className="w-4 h-4" />
               </a>
               <a href="#partner" className="btn-outline flex items-center gap-2">

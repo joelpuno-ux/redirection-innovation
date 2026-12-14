@@ -102,7 +102,13 @@ export function Footer() {
               </li>
             </ul>
             <div className="mt-6 flex gap-3">
-              <a href="#" className="w-10 h-10 rounded-lg bg-dark-800 flex items-center justify-center hover:bg-redirection-600 hover:text-white transition-colors text-dark-300">
+                            <a
+                href="https://www.facebook.com/profile.php?id=61597344870272"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="BillMoCo Express on Facebook"
+                className="w-10 h-10 rounded-lg bg-dark-800 flex items-center justify-center hover:bg-redirection-600 hover:text-white transition-colors text-dark-300"
+              >
                 📘
               </a>
               <a href="#" className="w-10 h-10 rounded-lg bg-dark-800 flex items-center justify-center hover:bg-redirection-600 hover:text-white transition-colors text-dark-300">

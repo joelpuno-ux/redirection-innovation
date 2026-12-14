@@ -121,7 +121,12 @@ export function CoreServices() {
         </div>
 
         <div className="mt-8 text-center">
-          <a href="#order" className="btn-primary inline-flex items-center gap-2">
+          <a
+            href="https://m.me/61597344870272"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary inline-flex items-center gap-2"
+          >
             Umorder Ngayon <ArrowRight className="w-4 h-4" />
           </a>
         </div>

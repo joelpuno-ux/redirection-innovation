@@ -1,8 +1,9 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js'
 
-/** Supabase connection ng Kabyaw Eats merchant app.
- * Kapag inilipat na ito sa main Kabyaw Eats app, palitan lang ang file na ito
- * ng existing mong client (`supabaseUrl` + `supabaseAnonKey`).
+/** Supabase connection ng BillMoCo Express (admin console / Book of Accounts).
+ * Ang public site ay hindi na gumagamit ng Supabase client — ito ay para lamang sa
+ * restricted #/admin route. Kapag inilipat na ito sa main BillMoCo backend, palitan
+ * lang ang file na ito ng existing mong client (`supabaseUrl` + `supabaseAnonKey`).
  */
 
 export const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL ?? ''

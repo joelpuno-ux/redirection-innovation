@@ -6,20 +6,31 @@ export function Contact() {
       <div className="section-container">
         <div className="text-center mb-10 lg:mb-14">
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-redirection-100 text-redirection-700 text-sm font-medium mb-6">
-            <span className="w-2 h-2 rounded-full bg-redirection-600" />
+                        <span className="w-2 h-2 rounded-full bg-redirection-600" />
             Get In Touch
           </span>
           <h2 className="section-title">Partner With Us</h2>
           <p className="section-subtitle">
-            Local merchants and riders — join the Kabyaw Eats ecosystem and grow your business
-            with fair commissions and dedicated local support.
+            Local merchants and whitelisted riders — join BillMoCo Express and grow your business
+            with transparent service fees and dedicated local support across District 4, Nueva Ecija.
           </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16">
           {/* Contact Form */}
           <div className="bg-white rounded-2xl p-8 lg:p-12 shadow-premium border border-gray-100">
-            <h3 className="text-2xl font-bold text-corporate-900 mb-6">Join the Network</h3>
+            <h3 className="text-2xl font-bold text-corporate-900 mb-2">Join BillMoCo Express</h3>
+            <p className="text-sm text-corporate-600 mb-6">
+              Merchants and whitelisted riders — send us your details and our partner team will
+              reach out. You can also email{' '}
+              <a
+                href="mailto:support@redirectioninnovation.com"
+                className="text-redirection-600 hover:text-redirection-700 font-medium underline underline-offset-2"
+              >
+                support@redirectioninnovation.com
+              </a>{' '}
+              directly.
+            </p>
             <form
               onSubmit={(e) => {
                 e.preventDefault();
@@ -58,10 +69,12 @@ export function Contact() {
                 <label className="block text-sm font-medium text-dark-700 mb-1">I am interested in</label>
                 <select
                   className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-redirection-600 focus:border-redirection-600 outline-none transition-colors bg-white"
-                >
-                  <option>Merchant Partner (Store)</option>
-                  <option>Rider Partner (Delivery)</option>
-                  <option>Both</option>
+                                >
+                  <option>Merchant Partner — Food Order</option>
+                  <option>Merchant Partner — Bayad-Bills</option>
+                  <option>Merchant Partner — Pabili</option>
+                  <option>Rider Partner — Pahatid / Delivery (whitelisted)</option>
+                  <option>Both Merchant &amp; Rider</option>
                   <option>General Inquiry</option>
                 </select>
               </div>
@@ -70,7 +83,7 @@ export function Contact() {
                 <input
                   type="text"
                   className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-redirection-600 focus:border-redirection-600 outline-none transition-colors"
-                  placeholder="Cabiao, Gapan City, etc."
+                  placeholder="Cabiao, San Antonio, San Isidro, Jaen, Gapan"
                 />
               </div>
               <button
@@ -104,12 +117,13 @@ export function Contact() {
 
         {/* Partnership Highlights */}
         <div className="mt-12 lg:mt-16 rounded-2xl bg-redirection-600 p-8 lg:p-12 text-white shadow-premium-red overflow-hidden relative">
-          <div className="absolute top-0 left-0 w-full h-full opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-redirection-400/20 via-redirection-900/0 to-redirection-900/0" />
+                    <div className="absolute top-0 left-0 w-full h-full opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-redirection-400/20 via-redirection-900/0 to-redirection-900/0" />
           <div className="relative z-10 text-center">
             <h3 className="text-2xl lg:text-3xl font-bold mb-4">Ready to grow your business?</h3>
             <p className="text-redirection-100/90 mb-8 max-w-xl mx-auto">
-              Join Kabyaw Eats as a merchant or rider. Fair commissions, local support,
-              and a growing customer base in Cabiao and Gapan City.
+              Join BillMoCo Express as a merchant or a whitelisted rider. Transparent service fees,
+              dedicated local support, and a growing customer base across District 4, Nueva Ecija —
+              Cabiao, San Antonio, San Isidro, Jaen, and Gapan.
             </p>
             <a
               href="mailto:support@redirectioninnovation.com"

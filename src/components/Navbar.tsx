@@ -107,12 +107,14 @@ export function Navbar() {
 
 
                         <a
-              href="#order"
-              className="block px-4 py-3 bg-redirection-600 text-white text-center font-medium rounded-xl hover:bg-redirection-700 transition-colors"
-              onClick={() => setIsOpen(false)}
-            >
-              Umorder Ngayon
-            </a>
+                          href="https://m.me/61597344870272"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="block px-4 py-3 bg-redirection-600 text-white text-center font-medium rounded-xl hover:bg-redirection-700 transition-colors"
+                          onClick={() => setIsOpen(false)}
+                        >
+                          Umorder Ngayon
+                        </a>
           </div>
         </div>
       )}

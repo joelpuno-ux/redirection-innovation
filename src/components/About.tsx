@@ -29,11 +29,15 @@ export function About() {
             </div>
 
             <div className="bg-corporate-50 rounded-2xl p-8 border border-corporate-200 hover:border-redirection-300 transition-all duration-300">
-              <h3 className="text-xl font-bold text-corporate-900 mb-4">Our Story</h3>
+                            <h3 className="text-xl font-bold text-corporate-900 mb-4">Our Story</h3>
               <p className="text-corporate-600 leading-relaxed">
                 Redirection Innovation Inc. was founded with a vision to redirect how local
-                businesses operate in the digital age. From Kabyaw Eats to GoZeb and beyond,
-                we create tools that serve real communities.
+                businesses and households operate in the digital age. That vision comes to life
+                in <strong className="text-corporate-900">BillMoCo Express</strong> — our flagship
+                errand-and-delivery service bringing Pabili, Food Order, Bayad-Bills at Pahatid
+                to communities across District 4, Nueva Ecija. From a single town to five
+                municipalities and 98 barangays, we build technology that serves real people and
+                real neighborhoods.
               </p>
             </div>
           </div>
@@ -46,26 +50,31 @@ export function About() {
                 </div>
                 <h3 className="text-xl font-bold text-corporate-900">Regional Impact</h3>
               </div>
+              <p className="text-sm text-corporate-600 leading-relaxed mb-5">
+                BillMoCo Express proudly serves{' '}
+                <strong className="text-corporate-900">District 4, Nueva Ecija</strong> — covering
+                5 municipalities and 98 barangays.
+              </p>
               <div className="space-y-5">
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 rounded-full bg-redirection-600 flex items-center justify-center text-white text-xs font-bold">1</div>
                   <div>
                     <p className="font-bold text-corporate-900">Cabiao</p>
-                    <p className="text-sm text-corporate-600">Kabyaw Eats Homebase</p>
+                    <p className="text-sm text-corporate-600">BillMoCo Express Homebase</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 rounded-full bg-redirection-600 flex items-center justify-center text-white text-xs font-bold">2</div>
                   <div>
-                    <p className="font-bold text-corporate-900">Gapan City</p>
-                    <p className="text-sm text-corporate-600">Expanding Service Area</p>
+                    <p className="font-bold text-corporate-900">San Antonio · San Isidro</p>
+                    <p className="text-sm text-corporate-600">Active Service Area</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 rounded-full bg-redirection-600 flex items-center justify-center text-white text-xs font-bold">3</div>
                   <div>
-                    <p className="font-bold text-corporate-900">Central Luzon</p>
-                    <p className="text-sm text-corporate-600">Regional Expansion</p>
+                    <p className="font-bold text-corporate-900">Jaen · Gapan</p>
+                    <p className="text-sm text-corporate-600">Active Service Area</p>
                   </div>
                 </div>
               </div>
@@ -77,7 +86,7 @@ export function About() {
                   <Globe className="w-5 h-5 text-redirection-600" />
                 </div>
                 <h4 className="font-bold text-corporate-900 mb-2">Philippine Based</h4>
-                <p className="text-sm text-corporate-500">Headquartered in Cabiao, Nueva Ecija, serving Central Luzon and beyond.</p>
+                <p className="text-sm text-corporate-500">Headquartered in Cabiao, Nueva Ecija — powering BillMoCo Express across District 4.</p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-corporate-200 shadow-sm hover:border-redirection-300 transition-all duration-300">
                 <div className="w-10 h-10 bg-redirection-50 rounded-lg flex items-center justify-center mb-4">
