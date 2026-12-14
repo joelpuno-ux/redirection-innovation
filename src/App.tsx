@@ -1,6 +1,10 @@
 import { useEffect, useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
+import { CoreServices } from './components/CoreServices';
+import { SmartOrdering } from './components/SmartOrdering';
+import { Coverage } from './components/Coverage';
+import { HowItWorks } from './components/HowItWorks';
 import { KabyawEats } from './components/KabyawEats';
 import { GoZeb } from './components/GoZeb';
 import { About } from './components/About';
@@ -28,6 +32,10 @@ function App() {
     <div className="min-h-screen bg-white text-corporate-900 font-sans">
       <Navbar />
       <Hero />
+      <CoreServices />
+      <SmartOrdering />
+      <Coverage />
+      <HowItWorks />
       <KabyawEats />
       <GoZeb />
       <About />

@@ -3,9 +3,11 @@ import { Menu, X, Lock } from 'lucide-react';
 
 const navLinks = [
   { name: 'Home', href: '#home' },
-  { name: 'Products', href: '#products' },
-  { name: 'About Us', href: '#about' },
-  { name: 'Contact', href: '#contact' },
+  { name: 'Services', href: '#services' },
+  { name: 'Coverage', href: '#coverage' },
+  { name: 'How it Works', href: '#how-it-works' },
+  { name: 'Partner', href: '#partner' },
+  { name: 'About', href: '#about' },
 ];
 
 export function Navbar() {
@@ -52,14 +54,6 @@ export function Navbar() {
               </a>
             ))}
             <a
-              href="https://play.google.com/store/apps/details?id=com.kabyaw.eats"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-primary text-sm px-5 py-2.5"
-            >
-              Download Kabyaw Eats
-            </a>
-            <a
               href="#/admin"
               title="Admin Console"
               aria-label="Admin Console"
@@ -104,14 +98,20 @@ export function Navbar() {
               <Lock className="w-4 h-4" />
               Admin Console
             </a>
-            <a
-              href="https://play.google.com/store.apps/details?id=com.kabyaw.eats"
-              target="_blank"
-              rel="noopener noreferrer"
+
+
+
+
+
+
+
+
+                        <a
+              href="#order"
               className="block px-4 py-3 bg-redirection-600 text-white text-center font-medium rounded-xl hover:bg-redirection-700 transition-colors"
               onClick={() => setIsOpen(false)}
             >
-              Download Kabyaw Eats
+              Umorder Ngayon
             </a>
           </div>
         </div>

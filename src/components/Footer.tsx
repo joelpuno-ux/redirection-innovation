@@ -21,25 +21,33 @@ export function Footer() {
               Building technology solutions that empower local businesses and connect
               communities across the Philippines.
             </p>
+            <p className="text-dark-400 text-xs mt-4">
+              BillMoCo Express ay isang flagship service ng ReDirection Innovations Inc.
+            </p>
           </div>
 
           {/* Products */}
           <div>
-            <h4 className="text-white font-bold mb-6">Products</h4>
+            <h4 className="text-white font-bold mb-6">BillMoCo Express</h4>
             <ul className="space-y-3">
               <li>
-                <a href="#products" className="text-dark-300 hover:text-redirection-400 transition-colors text-sm">
-                  Kabyaw Eats
+                <a href="#services" className="text-dark-300 hover:text-redirection-400 transition-colors text-sm">
+                  Pabili
                 </a>
               </li>
               <li>
-                <a href="#gozeb" className="text-dark-300 hover:text-redirection-400 transition-colors text-sm">
-                  GoZeb
+                <a href="#services" className="text-dark-300 hover:text-redirection-400 transition-colors text-sm">
+                  Food Order
                 </a>
               </li>
               <li>
-                <a href="https://play.google.com/store/apps/details?id=com.kabyaw.eats" target="_blank" rel="noopener noreferrer" className="text-dark-300 hover:text-redirection-400 transition-colors text-sm">
-                  Customer App (Google Play)
+                <a href="#services" className="text-dark-300 hover:text-redirection-400 transition-colors text-sm">
+                  Bayad-Bills
+                </a>
+              </li>
+              <li>
+                <a href="#services" className="text-dark-300 hover:text-redirection-400 transition-colors text-sm">
+                  Pahatid
                 </a>
               </li>
             </ul>
@@ -108,11 +116,12 @@ export function Footer() {
         </div>
 
         <div className="pt-8 border-t border-dark-700 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-dark-500 text-sm">
-            &copy; {new Date().getFullYear()} Redirection Innovation Inc. All rights reserved.
+                    <p className="text-dark-500 text-sm">
+            &copy; {new Date().getFullYear()} ReDirection Innovations Inc. All rights reserved.
+            BillMoCo Express is a flagship service — built and operated by ReDirection Innovations Inc.
           </p>
           <p className="text-dark-500 text-sm">
-            Proudly built in the Philippines 🇵🇭
+            Serving with Purpose, Directing Success. 🇵🇭
           </p>
         </div>
       </div>

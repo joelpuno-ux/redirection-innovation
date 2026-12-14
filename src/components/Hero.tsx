@@ -1,105 +1,142 @@
-import { ArrowRight, Rocket, ShieldCheck, Globe, Flame } from 'lucide-react';
+import { ArrowRight, Store, Smartphone, LayoutGrid, MessageCircle, ShieldCheck } from 'lucide-react';
 import { useScrollReveal } from '../lib/useScrollReveal';
 
-const stats = [
-  { value: '10%', label: 'Commission from stores' },
-  { value: '5%', label: 'Commission from riders' },
-  { value: '2+', label: 'Cities served' },
-  { value: '3', label: 'App ecosystem' },
+const trustPoints = [
+  { icon: <MessageCircle className="w-5 h-5" />, label: 'Messenger-first ordering' },
+  { icon: <Smartphone className="w-5 h-5" />, label: 'Installable PWA' },
+  { icon: <ShieldCheck className="w-5 h-5" />, label: 'No signup required' },
+  { icon: <LayoutGrid className="w-5 h-5" />, label: '4 services, one app' },
 ];
 
-const features = [
+const services = [
   {
-    icon: <Rocket className="w-6 h-6" />,
-    title: 'Innovation',
-    desc: 'Cutting-edge technology solutions for local businesses in the Philippines.',
+    name: 'Pabili',
+    desc: 'Bumili ng kahit ano — grocery, palengke, sari-sari store.',
+    accent: 'bg-redirection-100 text-redirection-700',
   },
   {
-    icon: <ShieldCheck className="w-6 h-6" />,
-    title: 'Trusted Platform',
-    desc: 'Kabyaw Eats is approved on Google Play Store with secure payment processing.',
+    name: 'Food Order',
+    desc: 'Restaurant, eatery at karinderya — may special instructions.',
+    accent: 'bg-amber-100 text-amber-700',
   },
   {
-    icon: <Globe className="w-6 h-6" />,
-    title: 'Regional Impact',
-    desc: 'Empowering Cabiao, Gapan City, and surrounding communities with digital tools.',
+    name: 'Bayad-Bills',
+    desc: 'Bayad ng kuryente, tubig, internet at iba pang bills.',
+    accent: 'bg-emerald-100 text-emerald-700',
   },
   {
-    icon: <Flame className="w-6 h-6" />,
-    title: 'Growth Focused',
-    desc: 'Scaling from Central Luzon to serve more Filipino communities every day.',
+    name: 'Pahatid',
+    desc: 'Ipadala ang package o dokumento — rider ang bahala.',
+    accent: 'bg-corporate-100 text-corporate-700',
   },
 ];
+
+/** Linya ng apat na official service names sa subhead. */
+const SERVICE_LINE = 'Pabili, Food Order, Bayad-Bills at Pahatid';
 
 export function Hero() {
   const { ref, isVisible } = useScrollReveal(0.1, 0);
+  const ease = (cls: string) => (isVisible ? `reveal active ${cls}` : `reveal ${cls}`);
 
   return (
-    <section id="home" ref={ref} className="relative min-h-[90vh] flex items-center justify-center overflow-hidden bg-gradient-to-b from-corporate-50 via-corporate-100 to-corporate-50">
+    <section
+      id="home"
+      ref={ref}
+      className="relative overflow-hidden bg-gradient-to-b from-corporate-50 via-white to-corporate-50"
+    >
       {/* Background blobs */}
       <div className="absolute inset-0 overflow-hidden -z-10">
-        <div className="mesh-blob w-[600px] h-[600px] bg-redirection-100 top-[-10%] left-[-10%] rounded-full animate-float" />
-        <div className="mesh-blob w-[700px] h-[700px] bg-redirection-300/40 bottom-[-15%] right-[-15%] rounded-full animate-float" style={{ animationDelay: '2s' }} />
-        <div className="mesh-blob w-[400px] h-[400px] bg-redirection-200 top-[30%] right-[20%] rounded-full animate-float" style={{ animationDelay: '4s' }} />
+        <div className="mesh-blob w-[560px] h-[560px] bg-redirection-200/70 top-[-15%] left-[-10%] rounded-full animate-float" />
+        <div
+          className="mesh-blob w-[640px] h-[640px] bg-redirection-300/40 bottom-[-20%] right-[-15%] rounded-full animate-float"
+          style={{ animationDelay: '2s' }}
+        />
+        <div
+          className="mesh-blob w-[360px] h-[360px] bg-corporate-200/60 top-[35%] right-[25%] rounded-full animate-float"
+          style={{ animationDelay: '4s' }}
+        />
       </div>
 
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 py-20">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center max-w-5xl">
-          {/* Left: Content */}
-          <div className="space-y-6 max-w-xl">
-            <div className="flex items-center gap-2">
-              <div className="w-3 h-3 rounded-full bg-redirection-600 animate-pulse" />
-              <span className="text-sm font-semibold text-redirection-600 uppercase tracking-wider">
-                Serving with Purpose, Directing Success.
+      <div className="relative z-10 section-container py-16 lg:py-24">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          {/* Left: copy */}
+          <div className="max-w-xl">
+            <div className={`flex items-center gap-2 mb-6 ${ease('reveal-delay-1')}`}>
+              <span className="w-2.5 h-2.5 rounded-full bg-redirection-600 animate-pulse" />
+              <span className="text-sm font-semibold text-redirection-700 uppercase tracking-wider">
+                Flagship service ng Redirection Innovation Inc.
               </span>
             </div>
 
-            <h1 className={`text-5xl md:text-7xl lg:text-8xl font-bold leading-tight tracking-tight text-corporate-900 ${isVisible ? 'reveal active' : 'reveal reveal-delay-1'}`}>
-              Powering the Future of<br />
-              <span className="text-gradient">Local Innovation</span>
+            <h1
+              className={`text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight text-corporate-900 font-display ${ease(
+                'reveal-delay-1',
+              )}`}
+            >
+              Ang errands mo,{' '}
+              <span className="text-gradient">kami na ang bahala.</span>
             </h1>
 
-            <p className={`text-lg md:text-xl leading-relaxed text-corporate-600 max-w-lg ${isVisible ? 'reveal active' : 'reveal reveal-delay-2'}`}>
-              A homegrown Philippine technology company building digital solutions that empower
-              local businesses, connect communities, and drive economic growth in Central Luzon
-              and beyond.
+            <p
+              className={`mt-6 text-lg md:text-xl leading-relaxed text-corporate-600 ${ease(
+                'reveal-delay-2',
+              )}`}
+            >
+              BillMoCo Express — ang <strong className="text-corporate-900">{SERVICE_LINE}</strong> na
+              isang app lang ang kailangan. Umorder sa Messenger o sa installable PWA —{' '}
+              <strong className="text-corporate-900">walang signup na kailangan</strong>.
             </p>
 
-            <div className={`flex flex-wrap items-center gap-3 pt-4 ${isVisible ? 'reveal active' : 'reveal reveal-delay-3'}`}>
-              <a
-                href="#products"
-                className="btn-primary flex items-center gap-2 px-5 py-2.5 rounded-lg transition-all hover:shadow-lg"
-              >
-                Explore Our Products <ArrowRight className="w-4 h-4" />
+            <div className={`flex flex-wrap items-center gap-3 pt-8 ${ease('reveal-delay-3')}`}>
+              <a href="#order" className="btn-primary flex items-center gap-2">
+                Umorder Ngayon <ArrowRight className="w-4 h-4" />
               </a>
-              <a
-                href="#contact"
-                className="btn-ghost flex items-center gap-2 px-5 py-2.5 rounded-lg border border-corporate-400 hover:bg-corporate-50 transition-all"
-              >
-                Partner With Us
+              <a href="#partner" className="btn-outline flex items-center gap-2">
+                <Store className="w-4 h-4" /> Maging Partner Merchant
               </a>
             </div>
+
+            <ul className={`mt-10 grid grid-cols-2 gap-3 ${ease('reveal-delay-4')}`}>
+              {trustPoints.map((point) => (
+                <li
+                  key={point.label}
+                  className="flex items-center gap-2.5 text-sm font-medium text-corporate-700"
+                >
+                  <span className="w-8 h-8 rounded-lg bg-redirection-50 text-redirection-600 flex items-center justify-center flex-shrink-0">
+                    {point.icon}
+                  </span>
+                  {point.label}
+                </li>
+              ))}
+            </ul>
           </div>
 
-          {/* Right: Feature cards */}
-          <div className={`grid grid-cols-2 gap-6 ${isVisible ? 'reveal active' : 'reveal reveal-delay-4'}`}>
-            {features.map((feature, idx) => (
-              <div
-                key={feature.title}
-                className="bg-white/85 backdrop-blur-md border border-white/50 shadow-lg rounded-2xl p-6 group card-hover cursor-pointer"
-              >
-                <div className="w-12 h-12 bg-redirection-50 text-redirection-600 rounded-xl flex items-center justify-center mb-4 group-hover:bg-redirection-600 group-hover:text-white transition-colors">
-                  {feature.icon}
-                </div>
-                <h3 className="text-lg font-bold text-corporate-900 mb-2 group-hover:text-redirection-600 transition-colors">{feature.title}</h3>
-                <p className="text-sm text-corporate-600 leading-relaxed">{feature.desc}</p>
+          {/* Right: 4 service cards */}
+          <div className={ease('reveal-delay-3')}>
+            <div className="relative">
+              <div className="absolute inset-0 bg-redirection-600/10 rounded-3xl blur-2xl" />
+              <div className="relative grid grid-cols-2 gap-4">
+                {services.map((service) => (
+                  <div
+                    key={service.name}
+                    className="card-hover rounded-2xl bg-white/90 backdrop-blur-md border border-white/60 shadow-lg p-6"
+                  >
+                    <span
+                      className={`inline-flex px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide ${service.accent}`}
+                    >
+                      {service.name}
+                    </span>
+                    <p className="mt-3 text-sm text-corporate-600 leading-relaxed">
+                      {service.desc}
+                    </p>
+                  </div>
+                ))}
               </div>
-            ))}
+            </div>
           </div>
         </div>
       </div>
 
-      {/* Subtle bottom accent */}
       <div className="absolute bottom-0 left-0 right-0 h-px bg-corporate-200" />
     </section>
   );
